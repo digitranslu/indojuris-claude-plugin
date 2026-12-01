@@ -1,0 +1,17 @@
+{
+  "name": "indojuris",
+  "owner": {
+    "name": "Digital Transformation Luxembourg Sarl-s",
+    "url": "https://indojuris.id"
+  },
+  "metadata": {
+    "description": "IndoJuris plugins for Indonesian legal research in Claude."
+  },
+  "plugins": [
+    {
+      "name": "indojuris",
+      "source": "./",
+      "description": "Indonesian legal research: find statutes, regulations, Pasal and Constitutional Court decisions, trace amendments and implementing rules, and verify text against official PDF pages."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "indojuris": {
+      "type": "http",
+      "url": "https://indojuris.id/claudemcp"
+    }
+  }
+}

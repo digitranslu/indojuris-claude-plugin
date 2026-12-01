@@ -1,0 +1,19 @@
+{
+  "name": "indojuris",
+  "displayName": "IndoJuris",
+  "version": "1.0.0",
+  "description": "Indonesian legal research: find statutes, regulations, Pasal and Constitutional Court decisions, trace amendments and implementing rules, and verify text against official PDF pages.",
+  "author": {
+    "name": "Digital Transformation Luxembourg Sarl-s",
+    "email": "contact@digitrans.lu",
+    "url": "https://indojuris.id"
+  },
+  "homepage": "https://indojuris.id/claude",
+  "license": "MIT",
+  "keywords": ["indonesia", "law", "legal-research", "regulations", "pasal", "legislation"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://indojuris.id/claude",
+  "supportUrl": "https://indojuris.id/app?view=guide",
+  "privacyPolicyUrl": "https://indojuris.id/en/privacy",
+  "termsOfServiceUrl": "https://indojuris.id/en/terms"
+}
