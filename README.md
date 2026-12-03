@@ -8,7 +8,6 @@ IndoJuris brings Indonesian legal research to Claude. It connects Claude to the 
 | --- | --- |
 | `.mcp.json` | Registers the remote IndoJuris MCP server at `https://indojuris.id/claudemcp` (Streamable HTTP). |
 | `skills/indonesian-legal-research` | A research workflow skill that tells Claude how to frame Indonesian legal issues, use the IndoJuris tools, check currentness and verify wording against official pages. |
-| `assets/` | Plugin icon and logo. |
 
 The plugin contains no executable code, hooks or local servers. It does not change Claude permissions or settings.
 

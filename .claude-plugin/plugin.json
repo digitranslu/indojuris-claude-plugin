@@ -11,8 +11,14 @@
   "homepage": "https://indojuris.id/claude",
   "repository": "https://github.com/digitranslu/indojuris-claude-plugin",
   "license": "MIT",
-  "keywords": ["indonesia", "law", "legal-research", "regulations", "pasal", "legislation"],
-  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "indonesia",
+    "law",
+    "legal-research",
+    "regulations",
+    "pasal",
+    "legislation"
+  ],
   "documentationUrl": "https://indojuris.id/claude",
   "supportUrl": "https://indojuris.id/app?view=guide",
   "privacyPolicyUrl": "https://indojuris.id/en/privacy",
